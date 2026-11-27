@@ -16,6 +16,36 @@
   ],
   "known_shows": [
     {
+      "artist": "Backstreet Boys",
+      "date": "2027-06-08",
+      "venue_or_city": "The O2, Londen (VK)",
+      "source_url": "https://www.theo2.co.uk/events"
+    },
+    {
+      "artist": "Backstreet Boys",
+      "date": "2027-06-09",
+      "venue_or_city": "The O2, Londen (VK)",
+      "source_url": "https://www.theo2.co.uk/events"
+    },
+    {
+      "artist": "Backstreet Boys",
+      "date": "2027-06-11",
+      "venue_or_city": "The O2, Londen (VK)",
+      "source_url": "https://www.theo2.co.uk/events"
+    },
+    {
+      "artist": "Backstreet Boys",
+      "date": "2027-06-12",
+      "venue_or_city": "The O2, Londen (VK)",
+      "source_url": "https://www.theo2.co.uk/events"
+    },
+    {
+      "artist": "Backstreet Boys",
+      "date": "2027-07-02",
+      "venue_or_city": "Johan Cruijff ArenA, Amsterdam",
+      "source_url": "https://www.johancruijffarena.nl/en/news/evenementen/backstreet-boys-at-the-johan-cruijff-arena/"
+    },
+    {
       "artist": "Ikkimel",
       "date": "2026-11-27",
       "venue_or_city": "Mitsubishi Electric HALLE, Düsseldorf (DE)",
