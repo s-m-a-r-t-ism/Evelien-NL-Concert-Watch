@@ -20,8 +20,14 @@
       "date": "2026-11-27",
       "venue_or_city": "Mitsubishi Electric HALLE, Düsseldorf (DE)",
       "source_url": "https://www.mitsubishi-electric-halle.de/"
+    },
+    {
+      "artist": "FS Green",
+      "date": "2026-12-05",
+      "venue_or_city": "Gashouder (Westergas), Amsterdam",
+      "source_url": "https://gashouder.nl/en/"
     }
   ],
-  "last_run": "2026-11-16T00:00:00+01:00",
+  "last_run": "2026-11-27T00:00:00+01:00",
   "last_run_by": "Thinkpad_thuis"
 }
