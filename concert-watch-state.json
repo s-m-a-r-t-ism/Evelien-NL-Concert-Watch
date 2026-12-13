@@ -56,8 +56,20 @@
       "date": "2026-12-05",
       "venue_or_city": "Gashouder (Westergas), Amsterdam",
       "source_url": "https://gashouder.nl/en/"
+    },
+    {
+      "artist": "Backstreet Boys",
+      "date": "2027-07-03",
+      "venue_or_city": "Johan Cruijff ArenA, Amsterdam",
+      "source_url": "https://www.johancruijffarena.nl/en/news/evenementen/backstreet-boys-at-the-johan-cruijff-arena/"
+    },
+    {
+      "artist": "Backstreet Boys",
+      "date": "2027-07-04",
+      "venue_or_city": "Johan Cruijff ArenA, Amsterdam",
+      "source_url": "https://www.johancruijffarena.nl/en/news/evenementen/backstreet-boys-at-the-johan-cruijff-arena/"
     }
   ],
-  "last_run": "2026-12-06T12:00:00+01:00",
+  "last_run": "2026-12-13T21:35:00+01:00",
   "last_run_by": "Cloud"
 }
